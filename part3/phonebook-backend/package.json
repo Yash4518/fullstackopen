@@ -8,12 +8,14 @@
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
+    "dev": "node --watch index.js",
     "build:ui": "shx rm -rf dist && npm --prefix ../../part2/the-phonebook run build && shx cp -r ../../part2/the-phonebook/dist dist",
     "deploy:full": "npm run build:ui && git add . && git commit -m \"Update phonebook frontend\" && git push",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
     "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "mongodb": "^7.10.0",
     "mongoose": "^9.13.2",
