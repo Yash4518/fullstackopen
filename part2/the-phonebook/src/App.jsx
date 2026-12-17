@@ -73,7 +73,7 @@ const App = () => {
         setNewNumber('')
       })
       .catch(error => {
-        console.log('Error adding person:', error)
+        showError(error.response.data.error)
       })
   }
 

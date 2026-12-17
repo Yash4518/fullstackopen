@@ -9,6 +9,7 @@
   "scripts": {
     "start": "node index.js",
     "dev": "node --watch index.js",
+    "lint": "eslint .",
     "build:ui": "shx rm -rf dist && npm --prefix ../../part2/the-phonebook run build && shx cp -r ../../part2/the-phonebook/dist dist",
     "deploy:full": "npm run build:ui && git add . && git commit -m \"Update phonebook frontend\" && git push",
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -22,6 +23,11 @@
     "morgan": "^1.12.1"
   },
   "devDependencies": {
+    "@eslint-react/eslint-plugin": "^5.30.9",
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^6.1.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
     "shx": "^0.4.0"
   }
 }
