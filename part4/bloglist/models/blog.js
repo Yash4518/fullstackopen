@@ -1,5 +1,10 @@
 const mongoose = require('mongoose')
 
+const config = require('../utils/config')
+
+mongoose.connect(config.MONGODB_URI)
+
+
 const blogSchema = mongoose.Schema({
   title: String,
   author: String,
