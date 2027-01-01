@@ -23,6 +23,10 @@ test('blogs are returned as json', async () => {
 
   assert.strictEqual(response.body[0].title, 'First blog')
   assert.strictEqual(response.body[1].title, 'Second blog')
+  response.body.forEach(blog => {
+    assert.strictEqual(typeof blog.id, 'string')
+    assert.strictEqual(blog._id, undefined)
+  })
 
 })
 
